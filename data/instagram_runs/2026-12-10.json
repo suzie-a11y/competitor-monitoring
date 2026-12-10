@@ -1,0 +1,51 @@
+{
+  "run_date": "2026-12-10",
+  "window_start": "2026-12-09T14:54:17.041219Z",
+  "window_end": "2026-12-10T14:54:17.041219Z",
+  "mode": "public_without_login",
+  "brands": [
+    {
+      "brand": "Spigen",
+      "market": "Global",
+      "username": "spigen",
+      "profile_url": "https://www.instagram.com/spigen/",
+      "checked_at": "2026-12-10T14:54:17.041481Z",
+      "status": "不可验证",
+      "reason": "公开页面不可验证：LoginRequiredException",
+      "posts": []
+    },
+    {
+      "brand": "BURGA",
+      "market": "Global",
+      "username": "burgaofficial",
+      "profile_url": "https://www.instagram.com/burgaofficial/",
+      "checked_at": "2026-12-10T14:54:17.310041Z",
+      "status": "不可验证",
+      "reason": "公开页面不可验证：LoginRequiredException",
+      "posts": []
+    },
+    {
+      "brand": "RHINOSHIELD",
+      "market": "Global",
+      "username": "rhinoshield",
+      "profile_url": "https://www.instagram.com/rhinoshield/",
+      "checked_at": "2026-12-10T14:54:17.508983Z",
+      "status": "不可验证",
+      "reason": "公开页面不可验证：LoginRequiredException",
+      "posts": []
+    },
+    {
+      "brand": "OtterBox",
+      "market": "Global",
+      "username": "otterbox",
+      "profile_url": "https://www.instagram.com/otterbox/",
+      "checked_at": "2026-12-10T14:54:17.661077Z",
+      "status": "不可验证",
+      "reason": "公开页面不可验证：LoginRequiredException",
+      "posts": []
+    }
+  ],
+  "verified_posts": 0,
+  "unverified_brands": 4,
+  "new_updates_appended": 0
+}
